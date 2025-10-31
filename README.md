@@ -1,6 +1,8 @@
 ## Stealphy Case
 
 <img width="2547" height="936" alt="image" src="https://github.com/user-attachments/assets/90b930cf-bb87-45d0-83a6-6c478c9dcc63" />
+<img width="1252" height="1042" alt="image" src="https://github.com/user-attachments/assets/da110190-f8ff-44c4-aa99-3f23e272f8c7" />
+
 
 
 Short documentation for architecture, stack, design decisions, and setup.
