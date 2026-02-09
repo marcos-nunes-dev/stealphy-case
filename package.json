@@ -13,10 +13,10 @@
     "db:reset": "prisma migrate reset --force --skip-generate --skip-seed && npm run prisma:push && npm run prisma:seed"
   },
   "dependencies": {
-    "@langchain/core": "^1.0.2",
+    "@langchain/core": "^1.1.19",
     "@langchain/openai": "^1.0.0",
     "@prisma/client": "^5.20.0",
-    "langchain": "^1.0.2",
+    "langchain": "^1.2.18",
     "next": "16.0.1",
     "openai": "^6.7.0",
     "react": "19.2.0",
